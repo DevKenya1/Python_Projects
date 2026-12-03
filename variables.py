@@ -1,18 +1,25 @@
-# Student variables
+ # A variable is created the moment we give it a value with "=".
+ # The name goes on the LEFT, the value goes on the RIGHT.
+name = "Amina"    
+# text goes inside quotes
+age = 25              
+height = 1.65         
+is_student = True 
+phone_number = "0796070811" 
+hostel = "KCA Hostel" 
 
-name = "Emmanuel"
-age = 25 + 5
-height = 1.75
-enrolled = True
 
-# Print each variable and its type
-print("Name:", name, "Type:", type(name))
-print("Age:", age, "Type:", type(age))
-print("Height:", height, "Type:", type(height))
-print("Enrolled:", enrolled, "Type:", type(enrolled))
+# print() shows what is inside a variable, so we can check it.
+print(name)
+print(age)
+print(height)
+print(is_student)
+print(phone_number)
+print(hostel)
 
-# Increase age by 1
-age = age + 1
-
-# Print age again
-print("New age:", age)
+print(type("Amina"))
+print(type(age))
+print(type(height))
+print(type(is_student))
+print(type(phone_number))
+print(type(hostel))
